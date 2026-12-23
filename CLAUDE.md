@@ -45,9 +45,8 @@ A change in engine code is not "done" until all three of the above pass.
 ### Backlog
 
 The prioritized list of engine improvements lives in
-[ENGINE_BACKLOG.md](ENGINE_BACKLOG.md). Autonomous agents (openclaw nightly)
-pull the top unticked item that fits their time budget. Humans also pick from
-here. Backlog grooming — adding/reordering/removing items — is a human
+[ENGINE_BACKLOG.md](ENGINE_BACKLOG.md). Agents and humans pick the top unticked
+item from here. Backlog grooming — adding/reordering/removing items — is a human
 decision; agents may leave notes under an item but must not rewrite the list.
 
 ---
